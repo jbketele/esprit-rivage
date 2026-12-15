@@ -49,17 +49,17 @@
 
                 <div class="form-group">
                     <label>Nom / Prénom</label>
-                    <input type="text" name="nom" required>
+                    <input type="text" name="nom" autocomplete="name" required>
                 </div>
 
                 <div class="form-group">
                     <label>Email</label>
-                    <input type="email" name="email" required>
+                    <input type="email" name="email" autocomplete="email" required>
                 </div>
 
                 <div class="form-group">
                     <label>Téléphone (optionnel)</label>
-                    <input type="tel" name="telephone">
+                    <input type="tel" name="telephone" autocomplete="tel" inputmode="tel">
                 </div>
 
                 <div class="form-group">
@@ -80,8 +80,10 @@
                     <label>Type de logement</label>
                     <select name="logement" required>
                         <option value="">-- Choisir --</option>
-                        <option value="studio">Studio / T2</option>
-                        <option value="t3">T3 / T4</option>
+                        <option value="studio">Studio</option>
+                        <option value="t2">T2</option>
+                        <option value="t3">T3</option>
+                        <option value="t4">T4</option>
                         <option value="maison">Maison</option>
                     </select>
                 </div>

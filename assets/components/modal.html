@@ -8,37 +8,45 @@
 
         <div class="mb-3">
             <label>Nom / Prénom</label>
-            <input type="text" class="form-control" name="nom" required>
+            <input type="text" class="form-control" name="nom" autocomplete="name" required>
         </div>
 
         <div class="mb-3">
-            <label>Email</label>
-            <input type="email" class="form-control" name="email" required>
+            <label>Adresse e-mail</label>
+            <input type="email" class="form-control" name="email" autocomplete="email" required>
         </div>
 
         <div class="mb-3">
             <label>Téléphone</label>
-            <input type="tel" class="form-control" name="telephone">
+            <input type="tel" class="form-control" name="telephone" autocomplete="tel" inputmode="tel">
         </div>
 
         <div class="mb-3">
-            <label>Adresse</label>
-            <input type="text" class="form-control" name="adresse">
+            <label>Adresse du bien</label>
+            <input type="text" class="form-control" name="adresse" autocomplete="street-address">
         </div>
 
         <div class="mb-3">
             <label>Type du bien (studio, T2, etc.)</label>
-            <input type="text" class="form-control" name="type de bien" required>
+            <select class="form-control" id="type-bien" name="type_bien" required>
+                <option value="">Sélectionnez une option</option>
+                <option value="Studio">Studio</option>
+                <option value="T2">T2</option>
+                <option value="T3">T3</option>
+                <option value="T4">T4</option>
+                <option value="maison">Maison</option>
+                <option value="autre">Autre</option>
+            </select>
         </div>
 
         <div class="mb-3">
             <label>Capacité (personnes)</label>
-            <input type="number" class="form-control" name="capacite">
+            <input type="number" class="form-control" name="capacite" min="1" step="1" inputmode="numeric">
         </div>
 
         <div class="mb-3">
             <label>Ville</label>
-            <input type="text" class="form-control" name="ville">
+            <input type="text" class="form-control" name="ville" autocomplete="address-level2">
         </div>
 
         <div class="mb-3">
@@ -50,16 +58,19 @@
             <fieldset>
                 <legend>Services souhaités</legend>
                 <div class="form-check">
-                    <input type="checkbox" class="form-check-input" name="services" value="essentiellle">
-                    <label class="form-check-label">Formule essentielle (entrées/sorties + ménage)</label>
+                    <input type="checkbox" class="form-check-input" name="services" value="essentiellle"
+                        id="service-essentielle">
+                    <label class="form-check-label" for="service-essentielle">Formule essentielle (entrées/sorties +
+                        ménage)</label>
                 </div>
                 <div class="form-check">
-                    <input type="checkbox" class="form-check-input" name="services" value="gestion locative">
-                    <label class="form-check-label">Gestion locative</label>
+                    <input type="checkbox" class="form-check-input" name="services" value="gestion locative"
+                        id="service-gestion">
+                    <label class="form-check-label" for="service-gestion">Gestion locative</label>
                 </div>
                 <div class="form-check">
-                    <input type="checkbox" class="form-check-input" name="services" value="ménage">
-                    <label class="form-check-label">Ménage</label>
+                    <input type="checkbox" class="form-check-input" name="services" value="ménage" id="service-ménage">
+                    <label class="form-check-label" for="service-ménage">Ménage</label>
                 </div>
             </fieldset>
         </div>
@@ -67,20 +78,37 @@
         <div class="mb-3">
             <label>Annonce existante ?</label><br>
 
-            <label>
-                <input type="radio" name="annonce" value="existante">
+            <label for="annonce-existante">
+                <input type="radio" name="annonce" value="existante" id="annonce-existante" checked>
                 Oui
             </label>
 
-            <label>
-                <input type="radio" name="annonce" value="non existante">
+            <label for="annonce-non-existante">
+                <input type="radio" name="annonce" value="non existante" id="annonce-non-existante">
                 Non
             </label>
         </div>
 
         <div class="mb-3">
-            <label>Message supplémentaire</label>
-            <textarea class="form-control" name="message"></textarea>
+            <label for="origine">Comment avez-vous connu Esprit Rivage ?</label>
+            <select class="form-control" id="origine" name="origine">
+                <option value="">Sélectionnez une option</option>
+                <option value="recherche_google">Recherche Google</option>
+                <option value="reseaux_sociaux">Réseaux sociaux</option>
+                <option value="bouche_a_oreille">Bouche-à-oreille</option>
+                <option value="agence_immobiliere">Agence immobilière</option>
+                <option value="autre">Autre</option>
+            </select>
+        </div>
+
+        <div class="mb-3" id="origine-precision-groupe" hidden>
+            <label for="origine-precision" id="origine-precision-label">Précision</label>
+            <input type="text" class="form-control" id="origine-precision" name="origine_precision">
+        </div>
+
+        <div class="mb-3">
+            <label>Message complémentaire</label>
+            <textarea class="form-control" name="message" rows="4"></textarea>
         </div>
 
         <button type="submit" class="btn btn-primary">

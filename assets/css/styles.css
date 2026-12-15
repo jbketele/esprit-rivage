@@ -742,8 +742,8 @@ header {
     gap: 16px;
 }
 
-/* 👉 2 colonnes uniquement sur desktop */
-@media (min-width: 992px) {
+/* Mobile first : deux colonnes à partir du format tablette */
+@media (min-width: 768px) {
     .form-grid {
         grid-template-columns: 1fr 1fr;
     }
@@ -752,6 +752,8 @@ header {
 form .btn {
     background-color: #1B3A57;
     color: white;
+    height: 40px;
+    line-height: 0px;
     padding: 10px 20px;
     border-radius: 6px;
     font-weight: 600;
@@ -764,4 +766,10 @@ form .btn {
 
 legend {
     font-size: 1rem;
+}
+
+/* Le bouton reste sous le message, quelle que soit la largeur */
+#devisForm > button[type="submit"] {
+    grid-column: 1 / -1;
+    width: 100%;
 }
