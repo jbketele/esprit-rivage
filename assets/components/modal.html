@@ -4,7 +4,7 @@
 
     <h2>Demande de devis</h2>
 
-    <form id="devisForm" class="form-grid" method="POST" netlify>
+    <form id="devisForm" class="form-grid" method="POST" action="/merci.html" netlify>
 
         <div class="mb-3">
             <label>Nom / Prénom</label>
@@ -58,19 +58,16 @@
             <fieldset>
                 <legend>Services souhaités</legend>
                 <div class="form-check">
-                    <input type="checkbox" class="form-check-input" name="services" value="essentiellle"
-                        id="service-essentielle">
-                    <label class="form-check-label" for="service-essentielle">Formule essentielle (entrées/sorties +
-                        ménage)</label>
+                    <input type="checkbox" class="form-check-input" name="services" value="essentielle">
+                    <label class="form-check-label">Formule essentielle (entrées/sorties + ménage)</label>
                 </div>
                 <div class="form-check">
-                    <input type="checkbox" class="form-check-input" name="services" value="gestion locative"
-                        id="service-gestion">
-                    <label class="form-check-label" for="service-gestion">Gestion locative</label>
+                    <input type="checkbox" class="form-check-input" name="services" value="gestion locative">
+                    <label class="form-check-label">Gestion locative</label>
                 </div>
                 <div class="form-check">
-                    <input type="checkbox" class="form-check-input" name="services" value="ménage" id="service-ménage">
-                    <label class="form-check-label" for="service-ménage">Ménage</label>
+                    <input type="checkbox" class="form-check-input" name="services" value="ménage">
+                    <label class="form-check-label">Ménage</label>
                 </div>
             </fieldset>
         </div>
