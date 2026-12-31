@@ -115,7 +115,7 @@ header {
 .header-buttons {
     width: 100%;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     margin-top: 0.5rem;
 }
 
@@ -769,7 +769,7 @@ legend {
 }
 
 /* Le bouton reste sous le message, quelle que soit la largeur */
-#devisForm > button[type="submit"] {
+#devisForm>button[type="submit"] {
     grid-column: 1 / -1;
     width: 100%;
 }
